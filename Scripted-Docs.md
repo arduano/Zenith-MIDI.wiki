@@ -5,9 +5,9 @@ Please learn C# first before using this.
 ## `IO.LoadTexture()`
 ### Load a texture from a relative path
 By default, the UV coordinates are set to loop (instead of clip), and filtering is nearest neighbor
-- `LoadTexture(string path)`
-- `LoadTexture(string path, bool linear)` Linear texture filtering
-- `LoadTexture(string path, bool uvLoop, bool linear)` Clipped UV coordinates
+- `Texture LoadTexture(string path)`
+- `Texture LoadTexture(string path, bool linear)` Linear texture filtering
+- `Texture LoadTexture(string path, bool uvLoop, bool linear)` Clipped UV coordinates
 
 ## `IO.RenderQuad()`
 ### Render a rectangle (textured or untextured)
@@ -26,3 +26,34 @@ By default, the UV coordinates are set to loop (instead of clip), and filtering 
 - `RenderShape(Vector2d v1, Vector2d v2, Vector2d v3, Vector2d v4, Color4 topLeft, Color4 topRight, Color4 bottomRight, Color4 bottomLeft)`
 - `RenderShape(Vector2d v1, Vector2d v2, Vector2d v3, Vector2d v4, Color4 topLeft, Color4 topRight, Color4 bottomRight, Color4 bottomLeft, Texture tex)`
 - `RenderShape(Vector2d v1, Vector2d v2, Vector2d v3, Vector2d v4, Color4 topLeft, Color4 topRight, Color4 bottomRight, Color4 bottomLeft, Texture tex, Vector2d uv1, Vector2d uv2, Vector2d uv3, Vector2d uv4)`
+
+## `IO.SelectTextureShader()`
+### Select a texture shader (same as the ones in the textured plugin)
+- `SelectTextureShader(TextureShaders shader)`
+
+## `IO.ForceFlushBuffer()`
+### Flush the current vertex buffers.
+This should mainly be used if you are directly interacting with OpenGL (e.g. calling `GL.BlendFunc()`)
+- `ForceFlushBuffer()`
+
+# The Util Class
+
+## `Util.GetKeyboardLayout()`
+### Calculate a keyboard layout (key and note positions, other metadata)
+Due to how common this task is, it was placed in its own utility function
+- `KeyLayout GetKeyboardLayout(int firstNote, int lastNote, KeyboardOptions options)`
+
+## `Util.IsBlackKey()`
+### Checks if a key is black
+- `boolIsBlackKey(int key)`
+
+## `Util.BlackNotesAbove()`
+### Places black notes after white ones in the list
+Loops over the list twice, first time returning only white notes, second time only black notes
+- `IEnumerable<Note> BlackNotesAbove(IEnumerable<Note> notes)`
+
+## `Util.BlendColors()`
+### Blends the second color above the first based on alpha
+- `Color4 BlendColors(Color4 col1, Color4 col2)`
+
+
