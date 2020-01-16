@@ -3,7 +3,7 @@
 Please learn C# first before using this.
 
 ## `RenderQuad()`
-
+### Render a rectangle (textured or untextured)
 - `RenderQuad(double left, double top, double right, double bottom, Color4 col)`
 - `RenderQuad(double left, double top, double right, double bottom, Color4 col, Texture tex)`
 - `RenderQuad(double left, double top, double right, double bottom, Color4 col, Texture tex, double uvLeft, double uvTop, double uvRight, double uvBottom)`
