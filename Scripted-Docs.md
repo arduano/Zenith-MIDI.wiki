@@ -5,6 +5,7 @@ Please learn C# first before using this.
 ## `IO.LoadTexture()`
 ### Load a texture from a relative path
 By default, the UV coordinates are set to loop (instead of clip), and filtering is nearest neighbor
+Can only be called from inside the Load() function
 - `Texture LoadTexture(string path)`
 - `Texture LoadTexture(string path, bool linear)` Linear texture filtering
 - `Texture LoadTexture(string path, bool uvLoop, bool linear)` Clipped UV coordinates
@@ -56,4 +57,17 @@ Loops over the list twice, first time returning only white notes, second time on
 ### Blends the second color above the first based on alpha
 - `Color4 BlendColors(Color4 col1, Color4 col2)`
 
+# Object definitions
 
+## `Texture` class
+Describes a texture
+```cs
+{
+    int width; // width in pixels
+    int height; // height in pixels
+    double aspectRatio; // (width / height)
+    string path; // Relative file path
+    bool linear; // linear shading (instead of nearest neighbor)
+    bool looped; // looped UV coordinates
+}
+```
