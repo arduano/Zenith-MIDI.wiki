@@ -2,6 +2,13 @@ Please learn C# first before using this.
 
 # The IO Class
 
+## `IO.LoadTexture()`
+### Load a texture from a relative path
+By default, the UV coordinates are set to loop (instead of clip), and filtering is nearest neighbor
+- `LoadTexture(string path)`
+- `LoadTexture(string path, bool linear)` Linear texture filtering
+- `LoadTexture(string path, bool uvLoop, bool linear)` Clipped UV coordinates
+
 ## `IO.RenderQuad()`
 ### Render a rectangle (textured or untextured)
 - `RenderQuad(double left, double top, double right, double bottom, Color4 col)`
