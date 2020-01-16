@@ -12,7 +12,7 @@ Please learn C# first before using this.
 - `RenderQuad(double left, double top, double right, double bottom, Color4 topLeft, Color4 topRight, Color4 bottomRight, Color4 bottomLeft, Texture tex, double uvLeft, double uvTop, double uvRight, double uvBottom)`
 
 ## ``RenderShape()``
-
+### Render a 4-angle shape (textured or untextured)
 - `RenderShape(Vector2d v1, Vector2d v2, Vector2d v3, Vector2d v4, Color4 col)`
 - `RenderShape(Vector2d v1, Vector2d v2, Vector2d v3, Vector2d v4, Color4 col, Texture tex)`
 - `RenderShape(Vector2d v1, Vector2d v2, Vector2d v3, Vector2d v4, Color4 col, Texture tex, Vector2d uv1, Vector2d uv2, Vector2d uv3, Vector2d uv4)`
