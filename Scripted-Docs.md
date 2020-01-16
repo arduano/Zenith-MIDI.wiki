@@ -45,7 +45,7 @@ Due to how common this task is, it was placed in its own utility function
 
 ## `Util.IsBlackKey()`
 ### Checks if a key is black
-- `boolIsBlackKey(int key)`
+- `bool IsBlackKey(int key)`
 
 ## `Util.BlackNotesAbove()`
 ### Places black notes after white ones in the list
